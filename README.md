@@ -12,39 +12,126 @@
 
 ## 📥 Download / 立即下載
 
-Go to the [**Releases**](https://github.com/train7-chw/SerialTT/releases/latest) page to download the latest portable package: **`SerialTT_V1.0.0_Win64.zip`**
+Go to the [**Releases**](https://github.com/train7-chw/SerialTT/releases/latest) page to download the latest portable package: **`SerialTT_V1.0.1_Win64.zip`**
 
 - **Portable (No Installation Required)**: Unzip the archive to any folder and run `SerialTT.exe`.
+- **Built-in Demo Files**: Includes a `Demo_Files/` folder with ready-to-run loopback samples (4-channel CSV waveforms, ANSI color & TrueColor pixel animations, full-command automation script, and preset macros) plus a bilingual `README.txt`.
 - **Clean User Data Storage**: User settings are automatically stored in `UserData\settings.json` (portable-friendly; falls back to `%APPDATA%\SerialTT\` if placed in a read-only folder).
 
-### 🔐 Security & Verification (V1.0.0)
-- **VirusTotal Scan Report**: [View VirusTotal Report](https://www.virustotal.com/gui/file/0429894a314580e29f699add657d507c445da7f4a83eb40d34b5905e43da0394?nocache=1)
-- **`SerialTT_V1.0.0_Win64.zip` SHA-256**:
+### 🔐 Security & Verification (V1.0.1)
+- **VirusTotal Scan Report**: [View VirusTotal Report](https://www.virustotal.com/gui/file/eaaf7e3aec95573a4c2a9b8abaa06d78d77608bf67b556bd0af853cc7cb54232?nocache=1)
+- **`SerialTT_V1.0.1_Win64.zip` SHA-256**:
   ```
-  0429894A314580E29F699ADD657D507C445DA7F4A83EB40D34B5905E43DA0394
+  EAAF7E3AEC95573A4C2A9B8ABAA06D78D77608BF67B556BD0AF853CC7CB54232
   ```
 - **`SerialTT.exe` SHA-256**:
   ```
-  F56CE505737041E054ACF5510981A1D5342965CBC3344CE4D9B3DE291D59E0B6
+  D55F5ABDBEB484AE9B78054F3C898F8507975C86A955DD05180A9C421A4520F5
   ```
 
 ---
 
-## ✨ Key Features / 核心功能
+## 🖼️ Screenshots & Feature Tour / 軟體功能介紹與畫面預覽
 
-- **Smart COM Port & Baud Rate Control**: Instant COM1–COM8 radio switching, auto-rescan, hot-plug detection, and custom baud rates.
-- **Rich Display Modes**: HEX, ASCII, HEX/ASCII Split View, Auto Wrap (+Tx), Timestamp (+Tx), and full **ANSI / VT100** escape sequence rendering (including Bright Colors, 256-Color, 24-bit TrueColor, cursor positioning, and built-in ANSI Reference Table).
-- **24 Programmable Macros (M1–M24)**: Supports direct HEX mode, custom button hover names, sequential/parallel loop transmission, and automatic CRC/Checksum tags (`!CRC`, `!CRC16_MODBUS`, `!CRC32`, `!LRC`, `!XOR8`, etc.).
-- **Built-in Advanced Debugging Suite**:
-  - 🔌 **Modbus RTU Tester** — Quick function code builder, auto CRC-16, and continuous polling.
-  - ⚡ **TX/RX Stress Test** — Stability, packet loss, and error rate benchmarking.
-  - 📜 **Micro Automation Script Console** — Supports `SEND`, `WAIT`, `WAIT_REGEX`, `LOOP`/`ENDLOOP`/`BREAK`, `SET`/`INC` variables, `IF_TIMEOUT`, `IF_RECEIVE`, `IF_NOT_RECEIVE`, `SET_DTR`/`SET_RTS`, `SET_BAUD`, `FLUSH`, `BEEP`, `ALERT`.
-  - 📼 **Record & Replay** — Capture and replay serial sessions with accurate timing.
-  - 📈 **Data Plotting** — Real-time multi-channel waveform visualizer (Regex & CSV parsing).
-  - 🔍 **CRC / Checksum Analyzer** — Reverse-engineer or compute 11+ CRC/Checksum algorithms.
-  - 🔬 **Logic & Timing Analyzer** — Multi-port (up to 4 COM ports) continuous timeline, pre-trigger buffering, overview minimap, and T/A/B/C timing markers.
-  - 📁 **Large File Transfer** — High-speed streaming transfer with HexDump preview.
-- **Multi-Language & Themes**: Instant switching between **English**, **繁體中文**, and **简体中文**, with **Dark Mode** and **Light Mode**.
+### 1. Main Terminal Window / 主畫面
+Instant COM1–COM8 radio switching, auto-rescan, hot-plug detection, HEX / ASCII / HEX+ASCII Split View / **ANSI-UTF8** rendering, instant Dark/Light themes, and **English / 繁體中文 / 简体中文** live language switching.
+
+提供 COM1–COM8 單鍵快速切換、自動重掃與熱插拔偵測、HEX / ASCII / 並列顯示 / **ANSI-UTF8** 彩色終端機渲染、明暗雙主題以及繁中/簡中/英文即時切換。
+
+![Main Window](screenshots/main.png)
+
+#### ANSI / VT100 24-bit TrueColor Pixel Rendering Demo / ANSI 全彩像素渲染展示
+Supports Bright Colors, 256-Color, 24-bit TrueColor RGB, cursor positioning, and flicker-free in-place screen refresh (`ESC[2J` / `ESC[H`). Try the included demos in `Demo_Files/`!
+
+支援亮色、256 色、24-bit TrueColor 真彩色、游標定位與零閃爍零殘影原地清屏刷新（內建 `Demo_Files/` 範例檔開箱即可體驗）。
+
+| 80×44 TrueColor Pixel Demo | 96×60 HD TrueColor Pixel Demo |
+| :---: | :---: |
+| ![ANSI Mario 80x44](screenshots/ANSI_Mario_TrueColorBlocks_80x44.png) | ![ANSI Mario 96x60](screenshots/ANSI_Mario_TrueColorBlocks_96x60.png) |
+
+---
+
+### 2. Macro Set (M1–M24) / 設定巨集
+Stores up to 24 preset commands (M1–M24) with single-click sending, sequential cycling, multi-frequency parallel transmission, per-row HEX mode, automatic CRC/Checksum tags (`!CRC`, `!CRC16_MODBUS`, `!CRC32`, `!LRC`, `!XOR8`, etc.), and hover name cards.
+
+預先儲存最多 24 組常用指令 (M1–M24)，支援單鍵快速發送、循環依序排程與多頻率並行發送、獨立 HEX 模式、自動附加校驗碼與按鈕懸停名稱卡片，適合重複性指令測試與設備輪詢。
+
+![Macro Set](screenshots/Macro_Set.png)
+
+---
+
+### 3. Send File (Raw Binary Sender) / 傳送檔案
+A pure Raw Data binary file sender supporting files of any size (including multi-MB firmware images) with fast streaming transfer and a 4KB HexDump + ASCII preview.
+
+純粹的 Raw Data 二進位檔案傳送器，支援任意大小的檔案（包含數十 MB 韌體檔），提供前 4KB HexDump/ASCII 預覽並從硬碟底層分塊高速送出。
+
+![Send File](screenshots/Send_File.png)
+
+---
+
+### 4. Modbus RTU Tester / Modbus RTU 測試
+Designed for Modbus RTU industrial protocol debugging: automatically computes and appends CRC-16 (Modbus) checksums, provides 01H–10H function code templates, color-coded packet highlighting, command history (`↑`/`↓`), and periodic polling.
+
+專為 Modbus RTU 工業通訊協定除錯設計，內建 01H–10H 常用功能碼範本、自動計算並附加 CRC-16 校驗碼、欄位語法著色與定時連續輪詢測試。
+
+![Modbus RTU Test](screenshots/Modbus_RTU_Test.png)
+
+---
+
+### 5. Micro Automation Script Console / 腳本傳送
+A lightweight serial automation script engine supporting `SEND`, `SEND HEX + !CRC`, `WAIT`, `WAIT_REGEX`, `LOOP`/`ENDLOOP`/`BREAK`, `SET`/`INC` variables, `IF_TIMEOUT`, `IF_RECEIVE`, `IF_NOT_RECEIVE`, `SET_DTR`/`SET_RTS`, `SET_BAUD`, `FLUSH`, `BEEP`, and `ALERT`—ideal for production testing and protocol handshaking.
+
+輕量級串列自動化腳本引擎，支援依序發送指令、等待回應與正規式比對、迴圈與條件跳轉、變數運算、硬體 DTR/RTS 腳位與鮑率動態切換，適合產線自動化測試與通訊交握驗證。
+
+![Script Console](screenshots/Script_Console.png)
+
+---
+
+### 6. Data Plotting / 波形分析
+Parses real-time numeric data from sensors or MCUs over the COM Port and plots up to 4 live channels using Regex, CSV/whitespace splitting, or HEX mode—ideal for motor PID tuning, sensor monitoring, and trend analysis.
+
+將 COM Port 即時收到的感測器或 MCU 數值解析並繪製成最多 4 通道即時曲線圖，支援正規表示式、CSV/空白分割與 16 進位模式，適合馬達 PID 調參與數值趨勢觀察。
+
+![Data Plotting](screenshots/Data_Plotting.png)
+
+---
+
+### 7. CRC / Checksum Analyzer / CRC 分析
+Reverse-engineers unknown protocol packet checksums automatically, or batch-calculates and verifies 11 common CRC / Checksum algorithms with byte-by-byte register calculation traces.
+
+自動逆向推導未知通訊封包所使用的 CRC / Checksum 演算法，或直接依指定演算法批次計算並驗證 11 種常見校驗碼，並於下方提供逐 Byte 暫存器運算過程追蹤。
+
+![CRC Checksum Analyzer](screenshots/CRC_Checksum_Analyzer.png)
+
+---
+
+### 8. Logic & Timing Analyzer / 邏輯時序分析
+True-scale continuous timeline supporting up to 4 simultaneous COM Ports (main TX/RX1 + 3 auxiliary RX2–RX4), positive/negative Pre-Trigger delay, T/A/B/C timing markers, overview minimap, and side-by-side operation with all other advanced tools.
+
+採用真實比例連續時間軸，支援同時監聽最多 4 個 COM Port（主埠 TX/RX1 + 3 組輔助埠 RX2–RX4）、正負觸發延遲 (Pre-Trigger)、T/A/B/C 相對時間量測與全景縮覽小地圖，並可與其他進階功能聯動監看 TX/RX 互動時序。
+
+![Logic Analyzer 1](screenshots/Analyzer1.png)
+![Logic Analyzer 2](screenshots/Analyzer2.png)
+![Logic Analyzer 3](screenshots/Analyzer3.png)
+
+---
+
+### 9. TX/RX Stress Test / TX/RX 壓力測試
+Evaluates serial hardware Tx/Rx stability, packet loss, mismatch rate, and Round-Trip Time (RTT) with Master (active) and Slave (echo) modes—supports dual-instance testing on the same PC or single-port TX/RX loopback baseline RTT measurement.
+
+評估串列通訊硬體收發穩定度、掉包率與往返延遲 (RTT)，支援 Master（主動對測）與 Slave（被動回傳）雙模式，可用於同機雙視窗對測或單埠 TX/RX 短路基準延遲量測。
+
+![TX/RX Stress Test 1](screenshots/TX_RX_Stress_Test1.png)
+![TX/RX Stress Test 2](screenshots/TX_RX_Stress_Test2.png)
+
+---
+
+### 10. Record & Replay / 錄製/重播
+Records all incoming raw COM Port data with millisecond timestamps and replays them with accurate original timing (including infinite loop replay)—ideal for simulating external sensors, reproducing field issues, and playing ANSI demos.
+
+即時錄製 COM Port 收到的所有原始資料與毫秒級時間戳，並可依原始時間間隔精準重播發送（支援無限循環重播），適合模擬感測器、重現現場封包與播放測試範例檔。
+
+![Record & Replay](screenshots/Record_Replay.png)
 
 ---
 
