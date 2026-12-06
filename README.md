@@ -45,9 +45,9 @@ Supports Bright Colors, 256-Color, 24-bit TrueColor RGB, cursor positioning, and
 
 支援亮色、256 色、24-bit TrueColor 真彩色、游標定位與零閃爍零殘影原地清屏刷新（內建 `Demo_Files/` 範例檔開箱即可體驗）。
 
-| 80×44 TrueColor Pixel Demo | 96×60 HD TrueColor Pixel Demo |
+| ANSI / VT100 Color & Attributes Demo | 96×60 HD TrueColor Pixel Demo |
 | :---: | :---: |
-| ![ANSI Mario 80x44](screenshots/ANSI_Mario_TrueColorBlocks_80x44.png) | ![ANSI Mario 96x60](screenshots/ANSI_Mario_TrueColorBlocks_96x60.png) |
+| ![ANSI Demo](screenshots/ANSI_Demo.png) | ![ANSI Mario 96x60](screenshots/ANSI_Mario_TrueColorBlocks_96x60.png) |
 
 ---
 
