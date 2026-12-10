@@ -1,8 +1,14 @@
 # SerialTT
 
-**SerialTT** is a professional, lightweight, portable Windows Serial Port Terminal & Hardware Debugging Tool designed for embedded engineers, firmware developers, and hardware testers.
+[![Latest Release](https://img.shields.io/github/v/release/train7-chw/SerialTT?style=flat-square&color=007BFF)](https://github.com/train7-chw/SerialTT/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/train7-chw/SerialTT/total?style=flat-square&color=28A745)](https://github.com/train7-chw/SerialTT/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0078D6?style=flat-square)](https://github.com/train7-chw/SerialTT/releases/latest)
+[![License](https://img.shields.io/badge/License-Freeware%20(Closed%20Source)-6C757D?style=flat-square)](LICENSE.txt)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-Verified-28A745?style=flat-square)](https://www.virustotal.com/gui/file/eaaf7e3aec95573a4c2a9b8abaa06d78d77608bf67b556bd0af853cc7cb54232?nocache=1)
 
-**SerialTT** 是一款專為嵌入式工程師、韌體開發者與硬體測試人員打造的專業、輕量、免安裝 Windows 序列埠終端機與除錯工具。
+**SerialTT** is a free, lightweight, portable Windows **Serial Port Terminal (UART / RS232 / RS485 / COM Port Monitor)** & all-in-one **Hardware Debugging Tool**—a modern alternative to Tera Term, PuTTY, RealTerm, CoolTerm, and SSCOM for embedded engineers, firmware developers, and hardware testers.
+
+**SerialTT** 是一款免費、輕量、免安裝的 Windows **序列埠終端機 / 串口助手與硬體除錯工具**（支援 UART / RS232 / RS485 / COM Port），專為嵌入式工程師、韌體開發者與硬體測試人員打造，整合 ANSI/VT100 彩色終端、Modbus RTU、波形分析、CRC 逆向分析與 4 埠邏輯時序分析。
 
 🌐 **Official Website / 官方網站**: https://sites.google.com/view/train7-chw/serialtt  
 📧 **Contact / Feedback**: train7@gmail.com  
@@ -38,7 +44,7 @@ Instant COM1–COM8 radio switching, auto-rescan, hot-plug detection, HEX / ASCI
 
 提供 COM1–COM8 單鍵快速切換、自動重掃與熱插拔偵測、HEX / ASCII / 並列顯示 / **ANSI-UTF8** 彩色終端機渲染、明暗雙主題以及繁中/簡中/英文即時切換。
 
-![Main Window](screenshots/main.png)
+![SerialTT Windows Serial Port Terminal Main Window 序列埠終端機主畫面](screenshots/main.png)
 
 #### ANSI / VT100 24-bit TrueColor Pixel Rendering Demo / ANSI 全彩像素渲染展示
 Supports Bright Colors, 256-Color, 24-bit TrueColor RGB, cursor positioning, and flicker-free in-place screen refresh (`ESC[2J` / `ESC[H`). Try the included demos in `Demo_Files/`!
@@ -92,7 +98,7 @@ Parses real-time numeric data from sensors or MCUs over the COM Port and plots u
 
 將 COM Port 即時收到的感測器或 MCU 數值解析並繪製成最多 4 通道即時曲線圖，支援正規表示式、CSV/空白分割與 16 進位模式，適合馬達 PID 調參與數值趨勢觀察。
 
-![Data Plotting](screenshots/Data_Plotting.png)
+![SerialTT Real-Time Serial Data Plotting 4-Channel Waveform 波形分析](screenshots/Data_Plotting.png)
 
 ---
 
@@ -110,7 +116,7 @@ True-scale continuous timeline supporting up to 4 simultaneous COM Ports (main T
 
 採用真實比例連續時間軸，支援同時監聽最多 4 個 COM Port（主埠 TX/RX1 + 3 組輔助埠 RX2–RX4）、正負觸發延遲 (Pre-Trigger)、T/A/B/C 相對時間量測與全景縮覽小地圖，並可與其他進階功能聯動監看 TX/RX 互動時序。
 
-![Logic Analyzer 1](screenshots/Analyzer1.png)
+![SerialTT Multi-Port Logic and Timing Analyzer 邏輯時序分析](screenshots/Analyzer1.png)
 ![Logic Analyzer 2](screenshots/Analyzer2.png)
 ![Logic Analyzer 3](screenshots/Analyzer3.png)
 
