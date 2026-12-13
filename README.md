@@ -53,9 +53,24 @@ Supports Bright Colors, 256-Color, 24-bit TrueColor RGB, cursor positioning, and
 
 支援亮色、256 色、24-bit TrueColor 真彩色、游標定位與零閃爍零殘影原地清屏刷新（內建 `Demo_Files/` 範例檔開箱即可體驗）。
 
-| ANSI / VT100 Color & Attributes Demo | 96×60 HD TrueColor Pixel Demo |
-| :---: | :---: |
-| ![ANSI Demo](screenshots/ANSI_Demo.png) | ![ANSI Mario 96x60](screenshots/ANSI_Mario_TrueColorBlocks_96x60.png) |
+<table>
+  <tr>
+    <th width="50%">ANSI / VT100 Color &amp; Attributes Demo</th>
+    <th width="50%">96×60 HD TrueColor Pixel Animation</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/ANSI_Demo.png" alt="ANSI VT100 Color and Attributes Demo" height="380" /></td>
+    <td align="center"><img src="screenshots/ANSI_Mario_TrueColorBlocks_96x60.gif" alt="SerialTT ANSI 96x60 HD TrueColor Pixel Animation" height="380" /></td>
+  </tr>
+  <tr>
+    <th width="50%">Real-Time ANSI Dashboard Animation</th>
+    <th width="50%">24-bit TrueColor Phoenix Animation</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/ANSI_Dashboard_Anim.gif" alt="SerialTT Real-Time ANSI Dashboard Animation" height="380" /></td>
+    <td align="center"><img src="screenshots/ANSI_Phoenix_Anim.gif" alt="SerialTT 24-bit TrueColor Phoenix Animation" height="380" /></td>
+  </tr>
+</table>
 
 ---
 
