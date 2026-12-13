@@ -5,6 +5,8 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0078D6?style=flat-square)](https://github.com/train7-chw/SerialTT/releases/latest)
 [![License](https://img.shields.io/badge/License-Freeware%20(Closed%20Source)-6C757D?style=flat-square)](LICENSE.txt)
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-Verified-28A745?style=flat-square)](https://www.virustotal.com/gui/file/eaaf7e3aec95573a4c2a9b8abaa06d78d77608bf67b556bd0af853cc7cb54232?nocache=1)
+[![Sponsor PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=flat-square&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/train7chw)
+[![Sponsor OPay](https://img.shields.io/badge/%E8%B4%8A%E5%8A%A9-%E6%AD%90%E4%BB%98%E5%AF%B6%20OPay-FF6B00?style=flat-square)](https://p.opay.tw/STnvX)
 
 **SerialTT** is a free, lightweight, portable Windows **Serial Port Terminal (UART / RS232 / RS485 / COM Port Monitor)** & all-in-one **Hardware Debugging Tool**—a modern alternative to Tera Term, PuTTY, RealTerm, CoolTerm, and SSCOM for embedded engineers, firmware developers, and hardware testers.
 
@@ -138,6 +140,17 @@ Records all incoming raw COM Port data with millisecond timestamps and replays t
 即時錄製 COM Port 收到的所有原始資料與毫秒級時間戳，並可依原始時間間隔精準重播發送（支援無限循環重播），適合模擬感測器、重現現場封包與播放測試範例檔。
 
 ![Record & Replay](screenshots/Record_Replay.png)
+
+---
+
+## ☕ Support & Sponsorship / 贊助支持
+
+**SerialTT** is completely free, portable, and ad-free. If this tool saves you time in embedded development or hardware debugging, feel free to buy the author a coffee to support ongoing updates and new free engineering utilities!
+
+**SerialTT** 完全免費、免安裝且無廣告。如果這款工具對您的嵌入式開發、韌體測試或硬體除錯有所幫助，歡迎請作者喝杯咖啡，支持後續持續更新與開發更多免費實用的工程工具！
+
+- 🌍 **PayPal（International / 海外贊助）**：[![Donate via PayPal](https://img.shields.io/badge/PayPal-paypal.me%2Ftrain7chw-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/train7chw)
+- 🇹🇼 **歐付寶 OPay（台灣贊助）**：[![透過歐付寶贊助](https://img.shields.io/badge/%E6%AD%90%E4%BB%98%E5%AF%B6%20OPay-%E8%B4%8A%E5%8A%A9%E6%94%AF%E6%8C%81-FF6B00?style=for-the-badge)](https://p.opay.tw/STnvX)
 
 ---
 
