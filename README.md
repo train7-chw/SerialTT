@@ -4,13 +4,13 @@
 [![Downloads](https://img.shields.io/github/downloads/train7-chw/SerialTT/total?style=flat-square&color=28A745)](https://github.com/train7-chw/SerialTT/releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0078D6?style=flat-square)](https://github.com/train7-chw/SerialTT/releases/latest)
 [![License](https://img.shields.io/badge/License-Freeware%20(Closed%20Source)-6C757D?style=flat-square)](LICENSE.txt)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-Verified-28A745?style=flat-square)](https://www.virustotal.com/gui/file/eaaf7e3aec95573a4c2a9b8abaa06d78d77608bf67b556bd0af853cc7cb54232?nocache=1)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-Verified-28A745?style=flat-square)](https://www.virustotal.com/gui/file/2a3cbd0d7164e81a0c2916c82dfce7cf1931622ac5f48462312fc44983a0b05e?nocache=1)
 [![Sponsor PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=flat-square&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/train7chw)
 [![Sponsor OPay](https://img.shields.io/badge/%E8%B4%8A%E5%8A%A9-%E6%AD%90%E4%BB%98%E5%AF%B6%20OPay-FF6B00?style=flat-square)](https://p.opay.tw/STnvX)
 
-**SerialTT** is a free, lightweight, portable Windows **Serial Port Terminal (UART / RS232 / RS485 / COM Port Monitor)** & all-in-one **Hardware Debugging Tool**—a modern alternative to Tera Term, PuTTY, RealTerm, CoolTerm, and SSCOM for embedded engineers, firmware developers, and hardware testers.
+**SerialTT** is a free, portable, multi-function Windows **Serial Port Terminal (UART / RS232 / RS485 / COM Port Monitor)** & **Hardware Debugging Tool**—a modern alternative to Tera Term, PuTTY, RealTerm, CoolTerm, and SSCOM for embedded engineers, firmware developers, and hardware testers.
 
-**SerialTT** 是一款免費、輕量、免安裝的 Windows **序列埠終端機 / 串口助手與硬體除錯工具**（支援 UART / RS232 / RS485 / COM Port），專為嵌入式工程師、韌體開發者與硬體測試人員打造，整合 ANSI/VT100 彩色終端、Modbus RTU、波形分析、CRC 逆向分析與 4 埠邏輯時序分析。
+**SerialTT** 是一款免費、免安裝、專業多功能的 Windows **序列埠終端機 / 串口助手與硬體除錯工具**（支援 UART / RS232 / RS485 / COM Port），專為嵌入式工程師、韌體開發者與硬體測試人員打造，整合 ANSI/VT100 彩色終端、Modbus RTU、波形分析、CRC 逆向分析與 4 埠邏輯時序分析。
 
 🌐 **Official Website / 官方網站**: https://sites.google.com/view/train7-chw/serialtt  
 📧 **Contact / Feedback**: train7@gmail.com  
@@ -20,21 +20,21 @@
 
 ## 📥 Download / 立即下載
 
-Go to the [**Releases**](https://github.com/train7-chw/SerialTT/releases/latest) page to download the latest portable package: **`SerialTT_V1.0.1_Win64.zip`**
+Go to the [**Releases**](https://github.com/train7-chw/SerialTT/releases/latest) page to download the latest portable package: **`SerialTT_V1.0.2_Win64.zip`**
 
 - **Portable (No Installation Required)**: Unzip the archive to any folder and run `SerialTT.exe`.
 - **Built-in Demo Files**: Includes a `Demo_Files/` folder with ready-to-run loopback samples (4-channel CSV waveforms, ANSI color & TrueColor pixel animations, full-command automation script, and preset macros) plus a bilingual `README.txt`.
 - **Clean User Data Storage**: User settings are automatically stored in `UserData\settings.json` (portable-friendly; falls back to `%APPDATA%\SerialTT\` if placed in a read-only folder).
 
-### 🔐 Security & Verification (V1.0.1)
-- **VirusTotal Scan Report**: [View VirusTotal Report](https://www.virustotal.com/gui/file/eaaf7e3aec95573a4c2a9b8abaa06d78d77608bf67b556bd0af853cc7cb54232?nocache=1)
-- **`SerialTT_V1.0.1_Win64.zip` SHA-256**:
+### 🔐 Security & Verification (V1.0.2)
+- **VirusTotal Scan Report**: [View VirusTotal Report](https://www.virustotal.com/gui/file/2a3cbd0d7164e81a0c2916c82dfce7cf1931622ac5f48462312fc44983a0b05e?nocache=1)
+- **`SerialTT_V1.0.2_Win64.zip` SHA-256**:
   ```
-  EAAF7E3AEC95573A4C2A9B8ABAA06D78D77608BF67B556BD0AF853CC7CB54232
+  2A3CBD0D7164E81A0C2916C82DFCE7CF1931622AC5F48462312FC44983A0B05E
   ```
 - **`SerialTT.exe` SHA-256**:
   ```
-  D55F5ABDBEB484AE9B78054F3C898F8507975C86A955DD05180A9C421A4520F5
+  107A49AE28AF2D9E4B7BAABE381A4390ECBDA0BC2113915AB591102D674B0199
   ```
 
 ---
@@ -140,9 +140,9 @@ True-scale continuous timeline supporting up to 4 simultaneous COM Ports (main T
 ---
 
 ### 9. TX/RX Stress Test / TX/RX 壓力測試
-Evaluates serial hardware Tx/Rx stability, packet loss, mismatch rate, and Round-Trip Time (RTT) with Master (active) and Slave (echo) modes—supports dual-instance testing on the same PC or single-port TX/RX loopback baseline RTT measurement.
+Evaluates serial hardware Tx/Rx stability, packet loss, mismatch rate, and Round-Trip Time (RTT) with Master, Slave, and single-window **Dual-Port (Master ↔ Slave)** modes—supporting independent Tx/Rx payloads, 11 CRC algorithms, and HEX `X`/`x` random generation & wildcard mask verification.
 
-評估串列通訊硬體收發穩定度、掉包率與往返延遲 (RTT)，支援 Master（主動對測）與 Slave（被動回傳）雙模式，可用於同機雙視窗對測或單埠 TX/RX 短路基準延遲量測。
+評估串列通訊硬體收發穩定度、掉包率與往返延遲 (RTT)，支援 Master、Slave 與單視窗「**雙埠對傳測試 (Master ↔ Slave)**」三模式，並具備獨立發送/接收設定、11 種 CRC 校驗及 HEX `X`/`x` 隨機發送與萬用遮罩比對功能。
 
 ![TX/RX Stress Test 1](screenshots/TX_RX_Stress_Test1.png)
 ![TX/RX Stress Test 2](screenshots/TX_RX_Stress_Test2.png)
