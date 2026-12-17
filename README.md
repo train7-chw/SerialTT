@@ -48,6 +48,13 @@ Instant COM1–COM8 radio switching, auto-rescan, hot-plug detection, HEX / ASCI
 
 ![SerialTT Windows Serial Port Terminal Main Window 序列埠終端機主畫面](screenshots/main.png)
 
+#### HEX/ASCII Split View & Right-Click Menu / HEX/ASCII 並列顯示右鍵功能
+Both panes in HEX/ASCII Split View support right-click **Copy Merged (HEX + ASCII)** (aligned `Address: HEX | ASCII` format ready for Notepad) and **Dual-View Bytes per Line** (fixed `8 / 16 / 32 Bytes`, custom `N Bytes`, or **Auto-Wrap by Divider** with synchronized selection).
+
+在 HEX/ASCII 並列顯示模式下，左右兩側顯示區皆支援右鍵「**合併複製 (HEX + ASCII)**」（輸出對齊之 `位址: HEX | ASCII` 格式可直接貼至記事本）以及「**並列每行 Byte 數**」（支援固定 `8 / 16 / 32 Bytes`、自訂 `N Bytes` 或「**依中線自動換行**」並同步反白選取）。
+
+![HEX/ASCII Split View Right-Click Menu](screenshots/main_HEX_ASCII_Demo.png)
+
 #### ANSI / VT100 24-bit TrueColor Pixel Rendering Demo / ANSI 全彩像素渲染展示
 Supports Bright Colors, 256-Color, 24-bit TrueColor RGB, cursor positioning, and flicker-free in-place screen refresh (`ESC[2J` / `ESC[H`). Try the included demos in `Demo_Files/`!
 
@@ -101,7 +108,17 @@ Designed for Modbus RTU industrial protocol debugging: automatically computes an
 
 ---
 
-### 5. Micro Automation Script Console / 腳本傳送
+### 5. TX/RX Stress Test / TX/RX 壓力測試
+Evaluates serial hardware Tx/Rx stability, packet loss, mismatch rate, and Round-Trip Time (RTT) with Master, Slave, and single-window **Dual-Port (Master ↔ Slave)** modes—supporting independent Tx/Rx payloads, 11 CRC algorithms, and HEX `X`/`x` random generation & wildcard mask verification.
+
+評估串列通訊硬體收發穩定度、掉包率與往返延遲 (RTT)，支援 Master、Slave 與單視窗「**雙埠對傳測試 (Master ↔ Slave)**」三模式，並具備獨立發送/接收設定、11 種 CRC 校驗及 HEX `X`/`x` 隨機發送與萬用遮罩比對功能。
+
+![TX/RX Stress Test (Single-Port)](screenshots/TX_RX_Stress_Test_V1.0.2.png)
+![TX/RX Stress Test (Dual-Port Master & Slave)](screenshots/TX_RX_Stress_Test2_V1.0.2.png)
+
+---
+
+### 6. Micro Automation Script Console / 腳本傳送
 A lightweight serial automation script engine supporting `SEND`, `SEND HEX + !CRC`, `WAIT`, `WAIT_REGEX`, `LOOP`/`ENDLOOP`/`BREAK`, `SET`/`INC` variables, `IF_TIMEOUT`, `IF_RECEIVE`, `IF_NOT_RECEIVE`, `SET_DTR`/`SET_RTS`, `SET_BAUD`, `FLUSH`, `BEEP`, and `ALERT`—ideal for production testing and protocol handshaking.
 
 輕量級串列自動化腳本引擎，支援依序發送指令、等待回應與正規式比對、迴圈與條件跳轉、變數運算、硬體 DTR/RTS 腳位與鮑率動態切換，適合產線自動化測試與通訊交握驗證。
@@ -110,7 +127,16 @@ A lightweight serial automation script engine supporting `SEND`, `SEND HEX + !CR
 
 ---
 
-### 6. Data Plotting / 波形分析
+### 7. Record & Replay / 錄製/重播
+Records all incoming raw COM Port data with millisecond timestamps and replays them with accurate original timing (including infinite loop replay)—ideal for simulating external sensors, reproducing field issues, and playing ANSI demos.
+
+即時錄製 COM Port 收到的所有原始資料與毫秒級時間戳，並可依原始時間間隔精準重播發送（支援無限循環重播），適合模擬感測器、重現現場封包與播放測試範例檔。
+
+![Record & Replay](screenshots/Record_Replay.png)
+
+---
+
+### 8. Data Plotting / 波形分析
 Parses real-time numeric data from sensors or MCUs over the COM Port and plots up to 4 live channels using Regex, CSV/whitespace splitting, or HEX mode—ideal for motor PID tuning, sensor monitoring, and trend analysis.
 
 將 COM Port 即時收到的感測器或 MCU 數值解析並繪製成最多 4 通道即時曲線圖，支援正規表示式、CSV/空白分割與 16 進位模式，適合馬達 PID 調參與數值趨勢觀察。
@@ -119,7 +145,7 @@ Parses real-time numeric data from sensors or MCUs over the COM Port and plots u
 
 ---
 
-### 7. CRC / Checksum Analyzer / CRC 分析
+### 9. CRC / Checksum Analyzer / CRC 分析
 Reverse-engineers unknown protocol packet checksums automatically, or batch-calculates and verifies 11 common CRC / Checksum algorithms with byte-by-byte register calculation traces.
 
 自動逆向推導未知通訊封包所使用的 CRC / Checksum 演算法，或直接依指定演算法批次計算並驗證 11 種常見校驗碼，並於下方提供逐 Byte 暫存器運算過程追蹤。
@@ -128,7 +154,7 @@ Reverse-engineers unknown protocol packet checksums automatically, or batch-calc
 
 ---
 
-### 8. Logic & Timing Analyzer / 邏輯時序分析
+### 10. Logic & Timing Analyzer / 邏輯時序分析
 True-scale continuous timeline supporting up to 4 simultaneous COM Ports (main TX/RX1 + 3 auxiliary RX2–RX4), positive/negative Pre-Trigger delay, T/A/B/C timing markers, overview minimap, and side-by-side operation with all other advanced tools.
 
 採用真實比例連續時間軸，支援同時監聽最多 4 個 COM Port（主埠 TX/RX1 + 3 組輔助埠 RX2–RX4）、正負觸發延遲 (Pre-Trigger)、T/A/B/C 相對時間量測與全景縮覽小地圖，並可與其他進階功能聯動監看 TX/RX 互動時序。
@@ -136,25 +162,6 @@ True-scale continuous timeline supporting up to 4 simultaneous COM Ports (main T
 ![SerialTT Multi-Port Logic and Timing Analyzer 邏輯時序分析](screenshots/Analyzer1.png)
 ![Logic Analyzer 2](screenshots/Analyzer2.png)
 ![Logic Analyzer 3](screenshots/Analyzer3.png)
-
----
-
-### 9. TX/RX Stress Test / TX/RX 壓力測試
-Evaluates serial hardware Tx/Rx stability, packet loss, mismatch rate, and Round-Trip Time (RTT) with Master, Slave, and single-window **Dual-Port (Master ↔ Slave)** modes—supporting independent Tx/Rx payloads, 11 CRC algorithms, and HEX `X`/`x` random generation & wildcard mask verification.
-
-評估串列通訊硬體收發穩定度、掉包率與往返延遲 (RTT)，支援 Master、Slave 與單視窗「**雙埠對傳測試 (Master ↔ Slave)**」三模式，並具備獨立發送/接收設定、11 種 CRC 校驗及 HEX `X`/`x` 隨機發送與萬用遮罩比對功能。
-
-![TX/RX Stress Test 1](screenshots/TX_RX_Stress_Test1.png)
-![TX/RX Stress Test 2](screenshots/TX_RX_Stress_Test2.png)
-
----
-
-### 10. Record & Replay / 錄製/重播
-Records all incoming raw COM Port data with millisecond timestamps and replays them with accurate original timing (including infinite loop replay)—ideal for simulating external sensors, reproducing field issues, and playing ANSI demos.
-
-即時錄製 COM Port 收到的所有原始資料與毫秒級時間戳，並可依原始時間間隔精準重播發送（支援無限循環重播），適合模擬感測器、重現現場封包與播放測試範例檔。
-
-![Record & Replay](screenshots/Record_Replay.png)
 
 ---
 
