@@ -82,9 +82,9 @@ Supports Bright Colors, 256-Color, 24-bit TrueColor RGB, cursor positioning, and
 ---
 
 ### 2. Macro Set (M1–M24) / 設定巨集
-Stores up to 24 preset commands (M1–M24) with single-click sending, sequential cycling, multi-frequency parallel transmission, per-row HEX mode, automatic CRC/Checksum tags (`!CRC`, `!CRC16_MODBUS`, `!CRC32`, `!LRC`, `!XOR8`, etc.), and hover name cards.
+Stores up to 24 preset commands (M1–M24) with single-click sending, sequential cycling, multi-frequency parallel transmission, per-row HEX mode, automatic CRC/Checksum tags (`!CRC`, `!CRC16_MODBUS`, `!CRC32`, `!LRC`, `!XOR8`, etc.), and **customizable M1–M24 button names** that automatically appear as a floating name card when hovering over each button.
 
-預先儲存最多 24 組常用指令 (M1–M24)，支援單鍵快速發送、循環依序排程與多頻率並行發送、獨立 HEX 模式、自動附加校驗碼與按鈕懸停名稱卡片，適合重複性指令測試與設備輪詢。
+預先儲存最多 24 組常用指令 (M1–M24)，支援單鍵快速發送、循環依序排程與多頻率並行發送、獨立 HEX 模式與自動附加校驗碼；**M1–M24 皆可自行設定按鈕名稱，滑鼠懸停於按鈕上時即自動顯示該按鈕名稱卡片**，適合重複性指令測試與設備輪詢。
 
 ![Macro Set](screenshots/Macro_Set.png)
 
@@ -119,9 +119,9 @@ Evaluates serial hardware Tx/Rx stability, packet loss, mismatch rate, and Round
 ---
 
 ### 6. Micro Automation Script Console / 腳本傳送
-A lightweight serial automation script engine supporting `SEND`, `SEND HEX + !CRC`, `WAIT`, `WAIT_REGEX`, `LOOP`/`ENDLOOP`/`BREAK`, `SET`/`INC` variables, `IF_TIMEOUT`, `IF_RECEIVE`, `IF_NOT_RECEIVE`, `SET_DTR`/`SET_RTS`, `SET_BAUD`, `FLUSH`, `BEEP`, and `ALERT`—ideal for production testing and protocol handshaking.
+A built-in serial automation script engine supporting `SEND`, `SEND HEX + !CRC`, `WAIT`, `WAIT_REGEX`, `LOOP`/`ENDLOOP`/`BREAK`, `SET`/`INC` variables, `IF_TIMEOUT`, `IF_RECEIVE`, `IF_NOT_RECEIVE`, `SET_DTR`/`SET_RTS`, `SET_BAUD`, `FLUSH`, `BEEP`, and `ALERT`—ideal for production testing and protocol handshaking.
 
-輕量級串列自動化腳本引擎，支援依序發送指令、等待回應與正規式比對、迴圈與條件跳轉、變數運算、硬體 DTR/RTS 腳位與鮑率動態切換，適合產線自動化測試與通訊交握驗證。
+內建串列自動化腳本引擎，支援依序發送指令、等待回應與正規式比對、迴圈與條件跳轉、變數運算、硬體 DTR/RTS 腳位與鮑率動態切換，適合產線自動化測試與通訊交握驗證。
 
 ![Script Console](screenshots/Script_Console.png)
 
@@ -167,9 +167,9 @@ True-scale continuous timeline supporting up to 4 simultaneous COM Ports (main T
 
 ## ☕ Support & Sponsorship / 贊助支持
 
-**SerialTT** is completely free, portable, and ad-free. If this tool saves you time in embedded development or hardware debugging, feel free to buy the author a coffee to support ongoing updates and new free engineering utilities!
+**SerialTT** will continue to be optimized and updated. Software development and maintenance take significant time and effort—your support and sponsorship are greatly appreciated to help us keep delivering more practical, high-quality features in the future.
 
-**SerialTT** 完全免費、免安裝且無廣告。如果這款工具對您的嵌入式開發、韌體測試或硬體除錯有所幫助，歡迎請作者喝杯咖啡，支持後續持續更新與開發更多免費實用的工程工具！
+本軟體將持續進行優化與更新，軟體開發與維護不易，懇請大家多多支持與贊助，以利未來持續推出更多優質實用的功能。
 
 - 🌍 **PayPal（International / 海外贊助）**：[![Donate via PayPal](https://img.shields.io/badge/PayPal-paypal.me%2Ftrain7chw-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/train7chw)
 - 🇹🇼 **歐付寶 OPay（台灣贊助）**：[![透過歐付寶贊助](https://img.shields.io/badge/%E6%AD%90%E4%BB%98%E5%AF%B6%20OPay-%E8%B4%8A%E5%8A%A9%E6%94%AF%E6%8C%81-FF6B00?style=for-the-badge)](https://p.opay.tw/STnvX)
