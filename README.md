@@ -4,7 +4,7 @@
 [![Downloads](https://img.shields.io/github/downloads/train7-chw/SerialTT/total?style=flat-square&color=28A745)](https://github.com/train7-chw/SerialTT/releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0078D6?style=flat-square)](https://github.com/train7-chw/SerialTT/releases/latest)
 [![License](https://img.shields.io/badge/License-Freeware%20(Closed%20Source)-6C757D?style=flat-square)](LICENSE.txt)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-Verified-28A745?style=flat-square)](https://www.virustotal.com/gui/file/2a3cbd0d7164e81a0c2916c82dfce7cf1931622ac5f48462312fc44983a0b05e?nocache=1)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-Verified-28A745?style=flat-square)](https://www.virustotal.com/gui/file/da88ffc1d3cab13825ff2c56f8a33c15cb90d81f0c0d67417417cab8659779e4?nocache=1)
 [![Sponsor PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=flat-square&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/train7chw)
 [![Sponsor OPay](https://img.shields.io/badge/%E8%B4%8A%E5%8A%A9-%E6%AD%90%E4%BB%98%E5%AF%B6%20OPay-FF6B00?style=flat-square)](https://p.opay.tw/STnvX)
 
@@ -20,21 +20,21 @@
 
 ## 📥 Download / 立即下載
 
-Go to the [**Releases**](https://github.com/train7-chw/SerialTT/releases/latest) page to download the latest portable package: **`SerialTT_V1.0.2_Win64.zip`**
+Go to the [**Releases**](https://github.com/train7-chw/SerialTT/releases/latest) page to download the latest portable package: **`SerialTT_V1.0.3_Win64.zip`**
 
 - **Portable (No Installation Required)**: Unzip the archive to any folder and run `SerialTT.exe`.
 - **Built-in Demo Files**: Includes a `Demo_Files/` folder with ready-to-run loopback samples (4-channel CSV waveforms, ANSI color & TrueColor pixel animations, full-command automation script, and preset macros) plus a bilingual `README.txt`.
-- **Clean User Data Storage**: User settings are automatically stored in `UserData\settings.json` (portable-friendly; falls back to `%APPDATA%\SerialTT\` if placed in a read-only folder).
+- **Project-Based User Data Storage**: Supports isolated **Project Profiles** (`UserData\<Project>\settings.json` + on-demand `Logs\`, `Macros\`, `Scripts\`, `Replays\`, `Exports\` subfolders; portable-friendly and falls back to `%APPDATA%\SerialTT\` if placed in a read-only folder).
 
-### 🔐 Security & Verification (V1.0.2)
-- **VirusTotal Scan Report**: [View VirusTotal Report](https://www.virustotal.com/gui/file/2a3cbd0d7164e81a0c2916c82dfce7cf1931622ac5f48462312fc44983a0b05e?nocache=1)
-- **`SerialTT_V1.0.2_Win64.zip` SHA-256**:
+### 🔐 Security & Verification (V1.0.3)
+- **VirusTotal Scan Report**: [View VirusTotal Report](https://www.virustotal.com/gui/file/da88ffc1d3cab13825ff2c56f8a33c15cb90d81f0c0d67417417cab8659779e4?nocache=1)
+- **`SerialTT_V1.0.3_Win64.zip` SHA-256**:
   ```
-  2A3CBD0D7164E81A0C2916C82DFCE7CF1931622AC5F48462312FC44983A0B05E
+  DA88FFC1D3CAB13825FF2C56F8A33C15CB90D81F0C0D67417417CAB8659779E4
   ```
 - **`SerialTT.exe` SHA-256**:
   ```
-  107A49AE28AF2D9E4B7BAABE381A4390ECBDA0BC2113915AB591102D674B0199
+  B466F887CAC84ED8CB59371C08F45519ADEAAC96F5F524FC445F35764A0AC529
   ```
 
 ---
@@ -82,9 +82,9 @@ Supports Bright Colors, 256-Color, 24-bit TrueColor RGB, cursor positioning, and
 ---
 
 ### 2. Macro Set (M1–M24) / 設定巨集
-Stores up to 24 preset commands (M1–M24) with single-click sending, sequential cycling, multi-frequency parallel transmission, per-row HEX mode, automatic CRC/Checksum tags (`!CRC`, `!CRC16_MODBUS`, `!CRC32`, `!LRC`, `!XOR8`, etc.), and **customizable M1–M24 button names** that automatically appear as a floating name card when hovering over each button.
+Stores up to 24 preset commands (M1–M24) with single-click sending, sequential cycling, multi-frequency parallel transmission, per-row HEX mode, automatic CRC/Checksum tags (`!CRC`, `!CRC16_MODBUS`, `!CRC32`, `!LRC`, `!XOR8`, etc.), and **customizable M1–M24 button names** with independent toggles to show custom names directly on buttons and/or as floating name cards on hover.
 
-預先儲存最多 24 組常用指令 (M1–M24)，支援單鍵快速發送、循環依序排程與多頻率並行發送、獨立 HEX 模式與自動附加校驗碼；**M1–M24 皆可自行設定按鈕名稱，滑鼠懸停於按鈕上時即自動顯示該按鈕名稱卡片**，適合重複性指令測試與設備輪詢。
+預先儲存最多 24 組常用指令 (M1–M24)，支援單鍵快速發送、循環依序排程與多頻率並行發送、獨立 HEX 模式與自動附加校驗碼；**M1–M24 皆可自行設定按鈕名稱，並提供「名稱顯示於按鈕上」與「滑鼠懸停顯示完整名稱卡片」獨立開關**，適合重複性指令測試與設備輪詢。
 
 ![Macro Set](screenshots/Macro_Set.png)
 
