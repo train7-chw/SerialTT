@@ -1,5 +1,7 @@
 # SerialTT
 
+**English / 繁體中文** | [🇨🇳 简体中文（免费绿色免安装串口调试助手）](README_zh-CN.md)
+
 [![Latest Release](https://img.shields.io/github/v/release/train7-chw/SerialTT?style=flat-square&color=007BFF)](https://github.com/train7-chw/SerialTT/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/train7-chw/SerialTT/total?style=flat-square&color=28A745)](https://github.com/train7-chw/SerialTT/releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0078D6?style=flat-square)](https://github.com/train7-chw/SerialTT/releases/latest)
@@ -10,7 +12,7 @@
 
 **SerialTT** is a free, portable, multi-function Windows **Serial Port Terminal (UART / RS232 / RS485 / COM Port Monitor)** & **Hardware Debugging Tool**—a modern alternative to Tera Term, PuTTY, RealTerm, CoolTerm, and SSCOM for embedded engineers, firmware developers, and hardware testers.
 
-**SerialTT** 是一款免費、免安裝、專業多功能的 Windows **序列埠終端機 / 串口助手與硬體除錯工具**（支援 UART / RS232 / RS485 / COM Port），專為嵌入式工程師、韌體開發者與硬體測試人員打造，整合 ANSI/VT100 彩色終端、Modbus RTU、波形分析、CRC 逆向分析與 4 埠邏輯時序分析。
+**SerialTT** 是一款免費、免安裝、專業多功能的 Windows **序列埠終端機 / 串口调试助手 / 串口调试工具**（支援 UART / RS232 / RS485 / COM Port，可作為 Tera Term / SSCOM / XCOM / SecureCRT 替代工具），專為嵌入式工程師、韌體開發者與硬體測試人員打造，整合 ANSI/VT100 彩色終端、Modbus RTU 调试、串口波形显示与实时曲线绘图、CRC16 校验和逆向分析、串口脚本自动化與 4 埠多串口逻辑时序监听分析。
 
 🌐 **Official Website / 官方網站**: https://sites.google.com/view/train7-chw/serialtt  
 📧 **Contact / Feedback**: train7@gmail.com  
@@ -141,7 +143,7 @@ Parses real-time numeric data from sensors or MCUs over the COM Port and plots u
 
 將 COM Port 即時收到的感測器或 MCU 數值解析並繪製成最多 4 通道即時曲線圖，支援正規表示式、CSV/空白分割與 16 進位模式，適合馬達 PID 調參與數值趨勢觀察。
 
-![SerialTT Real-Time Serial Data Plotting 4-Channel Waveform 波形分析](screenshots/Data_Plotting.png)
+![SerialTT Real-Time Serial Data Plotting 4-Channel Waveform 波形分析 串口波形显示 实时曲线绘图 PID调参](screenshots/Data_Plotting.png)
 
 ---
 
@@ -150,7 +152,7 @@ Reverse-engineers unknown protocol packet checksums automatically, or batch-calc
 
 自動逆向推導未知通訊封包所使用的 CRC / Checksum 演算法，或直接依指定演算法批次計算並驗證 11 種常見校驗碼，並於下方提供逐 Byte 暫存器運算過程追蹤。
 
-![CRC Checksum Analyzer](screenshots/CRC_Checksum_Analyzer.png)
+![SerialTT CRC16 Modbus 校验和逆向分析工具 CRC Checksum Analyzer](screenshots/CRC_Checksum_Analyzer.png)
 
 ---
 
@@ -159,7 +161,7 @@ True-scale continuous timeline supporting up to 4 simultaneous COM Ports (main T
 
 採用真實比例連續時間軸，支援同時監聽最多 4 個 COM Port（主埠 TX/RX1 + 3 組輔助埠 RX2–RX4）、正負觸發延遲 (Pre-Trigger)、T/A/B/C 相對時間量測與全景縮覽小地圖，並可與其他進階功能聯動監看 TX/RX 互動時序。
 
-![SerialTT Multi-Port Logic and Timing Analyzer 邏輯時序分析](screenshots/Analyzer1.png)
+![SerialTT Multi-Port Logic and Timing Analyzer 邏輯時序分析 多串口逻辑时序分析 抓包工具](screenshots/Analyzer1.png)
 ![Logic Analyzer 2](screenshots/Analyzer2.png)
 ![Logic Analyzer 3](screenshots/Analyzer3.png)
 
