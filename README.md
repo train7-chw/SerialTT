@@ -48,7 +48,7 @@ Instant COM1–COM8 radio switching, auto-rescan, hot-plug detection, HEX / ASCI
 
 提供 COM1–COM8 單鍵快速切換、自動重掃與熱插拔偵測、HEX / ASCII / 並列顯示 / **ANSI-UTF8** 彩色終端機渲染、明暗雙主題以及繁中/簡中/英文即時切換。
 
-![SerialTT Windows Serial Port Terminal Main Window 序列埠終端機主畫面](screenshots/main.png)
+![SerialTT Windows Serial Port Terminal Main Window 序列埠終端機主畫面 免费绿色免安装串口调试助手](screenshots/main2.png)
 
 #### HEX/ASCII Split View & Right-Click Menu / HEX/ASCII 並列顯示右鍵功能
 Both panes in HEX/ASCII Split View support right-click **Copy Merged (HEX + ASCII)** (aligned `Address: HEX | ASCII` format ready for Notepad) and **Dual-View Bytes per Line** (fixed `8 / 16 / 32 Bytes`, custom `N Bytes`, or **Auto-Wrap by Divider** with synchronized selection).

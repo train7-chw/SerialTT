@@ -12,7 +12,7 @@
 
 **SerialTT** 是一款**免费、绿色免安装、便携版、无广告**的 Windows **串口调试助手 / 串口调试工具 / 串口监视器**，全面支持 **UART / RS232 / RS485 / COM 口**通信调试，是 **Tera Term 替代、SSCOM 替代、XCOM 替代、SecureCRT 替代** 的新一代全能嵌入式硬件调试工具。
 
-内置 **ANSI / VT100 24位真彩色终端**、**Modbus RTU 调试工具（主站测试/轮询）**、**4 通道串口波形显示与实时曲线绘图（PID 调参工具）**、**CRC16 校验和逆向计算器**、**串口脚本自动化**、**串口定时发送**、**串口压力测试（丢包率/RTT）**、**串口录制回放**以及**多串口逻辑时序分析监听**，一站搞定单片机、嵌入式固件与工业设备调试需求。
+内置 **ANSI / VT100 24位真彩色终端**、**Modbus RTU 调试工具（主站测试/轮询）**、**串口压力测试（丢包率/RTT）**、**串口脚本自动化**、**串口录制回放**、**4 通道串口波形显示与实时曲线绘图（PID 调参工具）**、**CRC16 校验和逆向计算器**以及**多串口逻辑时序分析监听**，一站搞定单片机、嵌入式固件与工业设备调试需求。
 
 🌐 **官方网站**：https://sites.google.com/view/train7-chw/serialtt  
 📧 **反馈联系**：train7@gmail.com  
@@ -43,10 +43,15 @@
 
 ## 🖼️ 核心功能与界面预览
 
-### 1. 主窗口（串口监视器 / ANSI 真彩终端）
+### 1. 主窗口（串口监视器 / HEX+ASCII 双栏 / ANSI 真彩终端）
 支持 COM1–COM8 单键快速切换、热插拔自动扫描、HEX / ASCII / HEX+ASCII 双栏对照显示、**ANSI-UTF8** 彩色终端渲染、深色/浅色双主题，以及**简体中文 / 繁体中文 / 英文**即时切换。
 
-![SerialTT 免费绿色免安装 Windows 串口调试助手主界面](screenshots/main.png)
+![SerialTT 免费绿色免安装 Windows 串口调试助手主界面](screenshots/main2.png)
+
+#### HEX / ASCII 双栏对照与右键快捷功能
+支持左右同步高亮对照、快速复制十六进制/ASCII 数据与一键清除显示：
+
+![SerialTT 串口调试助手 HEX ASCII 双栏对照右键菜单](screenshots/main_HEX_ASCII_Demo.png)
 
 #### ANSI / VT100 24位真彩色动态渲染展示
 完整支持亮色、256 色、24-bit TrueColor RGB 与光标定位，针对 `ESC[2J` / `ESC[H` 做了防闪烁防残影原地刷新优化（解压后可直接在 `Demo_Files/` 播放体验）：
@@ -93,48 +98,48 @@
 
 ---
 
-### 5. 串口脚本自动化引擎 (Script Console)
+### 5. 串口压力测试 / 丢包测试 (TX/RX Stress Test)
+评估串口硬件收发稳定性、丢包率、误码率与往返延迟 (RTT)，支持 Master（主动发包）与 Slave（被动回环）双模式，支持单机双开对测或单口 TX/RX 短接基准延迟测试。
+
+![SerialTT 串口压力测试 丢包测试 单口自测 RTT往返延迟](screenshots/TX_RX_Stress_Test_V1.0.2.png)
+![SerialTT 串口压力测试 双口 Master Slave 对测](screenshots/TX_RX_Stress_Test2_V1.0.2.png)
+
+---
+
+### 6. 串口脚本自动化引擎 (Script Console)
 轻量级自动化测试脚本引擎，支持 `SEND`、`SEND HEX + !CRC`、`WAIT`、`WAIT_REGEX`、`LOOP`/`ENDLOOP`/`BREAK`、`SET`/`INC` 变量、`IF_TIMEOUT`、`IF_RECEIVE`、`SET_DTR`/`SET_RTS`、`SET_BAUD`、`FLUSH`、`BEEP` 与 `ALERT`，适用于产线自动化测试与协议握手验证。
 
 ![SerialTT 串口脚本自动化测试引擎](screenshots/Script_Console.png)
 
 ---
 
-### 6. 4 通道串口波形显示 / 串口绘图 / PID 调参工具 (Data Plotting)
+### 7. 串口录制与回放 (Record & Replay)
+完整录制串口接收的原始数据与毫秒级时间戳，并可按原始时间间隔精准回放发送（支持无限循环回放），适合模拟外设传感器、复现现场通信故障及播放 ANSI 演示文件。
+
+![SerialTT 串口录制回放 毫秒级时间戳重播](screenshots/Record_Replay.png)
+
+---
+
+### 8. 4 通道串口波形显示 / 串口绘图 / PID 调参工具 (Data Plotting)
 实时解析单片机或传感器通过串口上传的数值，绘制最多 4 通道实时动态曲线，支持正则表达式 (Regex)、CSV/空白分割与 HEX 模式，非常适合电机 PID 调参、传感器监控与数据趋势分析。
 
 ![SerialTT 串口波形显示 实时曲线绘图 4通道 PID调参工具](screenshots/Data_Plotting.png)
 
 ---
 
-### 7. CRC 计算器 / 校验和逆向分析工具 (CRC / Checksum Analyzer)
+### 9. CRC 计算器 / 校验和逆向分析工具 (CRC / Checksum Analyzer)
 面对未知通信协议数据包时，自动逆向推导所使用的 CRC / 校验和算法；也可按指定算法批量计算并验证 11 种常见校验（含 CRC16 Modbus），下方提供逐字节寄存器运算过程追踪。
 
 ![SerialTT CRC16 Modbus 计算器 校验和逆向分析工具](screenshots/CRC_Checksum_Analyzer.png)
 
 ---
 
-### 8. 多串口逻辑时序分析 / 抓包监听工具 (Logic & Timing Analyzer)
+### 10. 多串口逻辑时序分析 / 抓包监听工具 (Logic & Timing Analyzer)
 真实比例连续时间轴，支持同时监听最多 4 个串口（主口 TX/RX1 + 3 路辅助口 RX2–RX4），支持正负预触发延迟 (Pre-Trigger)、T/A/B/C 相对时间差测量与全景缩略图，可与其他工具联动抓包分析 TX/RX 时序。
 
 ![SerialTT 多串口逻辑时序分析 抓包监听工具](screenshots/Analyzer1.png)
 ![SerialTT 多串口同时监听时序分析 2](screenshots/Analyzer2.png)
 ![SerialTT 串口逻辑分析 Pre-Trigger 时序测量 3](screenshots/Analyzer3.png)
-
----
-
-### 9. 串口压力测试 / 丢包测试 (TX/RX Stress Test)
-评估串口硬件收发稳定性、丢包率、误码率与往返延迟 (RTT)，支持 Master（主动发包）与 Slave（被动回环）双模式，支持单机双开对测或单口 TX/RX 短接基准延迟测试。
-
-![SerialTT 串口压力测试 丢包测试 RTT往返延迟 1](screenshots/TX_RX_Stress_Test1.png)
-![SerialTT 串口收发稳定性压测 2](screenshots/TX_RX_Stress_Test2.png)
-
----
-
-### 10. 串口录制与回放 (Record & Replay)
-完整录制串口接收的原始数据与毫秒级时间戳，并可按原始时间间隔精准回放发送（支持无限循环回放），适合模拟外设传感器、复现现场通信故障及播放 ANSI 演示文件。
-
-![SerialTT 串口录制回放 毫秒级时间戳重播](screenshots/Record_Replay.png)
 
 ---
 
