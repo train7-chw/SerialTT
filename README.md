@@ -10,7 +10,7 @@
 [![Sponsor PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=flat-square&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/train7chw)
 [![Sponsor OPay](https://img.shields.io/badge/%E8%B4%8A%E5%8A%A9-%E6%AD%90%E4%BB%98%E5%AF%B6%20OPay-FF6B00?style=flat-square)](https://p.opay.tw/STnvX)
 
-**SerialTT** is a free, portable, multi-function Windows **Serial Port Terminal (UART / RS232 / RS485 / COM Port Monitor)** & **Hardware Debugging Tool**—a modern alternative to Tera Term, PuTTY, RealTerm, CoolTerm, and SSCOM for embedded engineers, firmware developers, and hardware testers.
+**SerialTT** is a free, portable, multi-function Windows **Serial Tool & Serial Port Terminal (UART / RS232 / RS485 / COM Port Monitor)** & **Hardware Debugging Tool**—a modern alternative to Tera Term, PuTTY, RealTerm, CoolTerm, and SSCOM for embedded engineers, firmware developers, and hardware testers.
 
 **SerialTT** 是一款免費、免安裝、專業多功能的 Windows **序列埠終端機 / 串口调试助手 / 串口调试工具**（支援 UART / RS232 / RS485 / COM Port，可作為 Tera Term / SSCOM / XCOM / SecureCRT 替代工具），專為嵌入式工程師、韌體開發者與硬體測試人員打造，整合 ANSI/VT100 彩色終端、Modbus RTU 调试、串口波形显示与实时曲线绘图、CRC16 校验和逆向分析、串口脚本自动化與 4 埠多串口逻辑时序监听分析。
 
